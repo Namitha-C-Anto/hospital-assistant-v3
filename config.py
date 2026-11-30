@@ -24,8 +24,11 @@ DATASET = os.getenv("DATASET", "dataset_v1")
 
 DOCS_PATH = BASE_DIR / "docs" / DATASET  
 
-QDRANT_HOST = os.getenv("QDRANT_HOST", "localhost")
-QDRANT_PORT = int(os.getenv("QDRANT_PORT", "6333"))
+# QDRANT_HOST = os.getenv("QDRANT_HOST", "localhost")
+# QDRANT_PORT = int(os.getenv("QDRANT_PORT", "6333"))
+QDRANT_URL = os.getenv("QDRANT_URL", "https://430df1fb-e348-4b2b-acd5-8d8f4fe67a1a.australia-southeast1-0.gcp.cloud.qdrant.io")
+QDRANT_API_KEY = os.getenv("QDRANT_API_KEY")
+
 COLLECTION_NAME = "hospital_documents"
 
 FASTAPI_URL = os.getenv("FASTAPI_URL", "http://localhost:8000")
